@@ -1,0 +1,280 @@
+<!DOCTYPE html>
+<html lang="ru">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>ZIMUL.RU — Официальный сайт</title>
+    <meta name="description" content="Официальный сайт проекта zimul.ru. Быстрая связь и оставление заявок.">
+    <style>
+        :root {
+            --bg-color: #0f172a;
+            --card-bg: #1e293b;
+            --text-main: #f8fafc;
+            --text-muted: #94a3b8;
+            --accent: #38bdf8;
+            --accent-hover: #0284c7;
+            --success: #22c55e;
+            --error: #ef4444;
+        }
+
+        * {
+            box-sizing: border-box;
+            margin: 0;
+            padding: 0;
+            font-family: -apple-system, BlinkMacSystemFont, "Segoe UI", Roboto, Helvetica, Arial, sans-serif;
+        }
+
+        body {
+            background-color: var(--bg-color);
+            color: var(--text-main);
+            display: flex;
+            flex-direction: column;
+            min-height: 100vh;
+            line-height: 1.6;
+        }
+
+        header {
+            padding: 20px 5%;
+            display: flex;
+            justify-content: space-between;
+            align-items: center;
+            border-bottom: 1px solid #334155;
+        }
+
+        .logo {
+            font-size: 1.5rem;
+            font-weight: 800;
+            letter-spacing: 1px;
+            color: var(--accent);
+            text-decoration: none;
+        }
+
+        main {
+            flex: 1;
+            display: flex;
+            flex-direction: column;
+            align-items: center;
+            justify-content: center;
+            padding: 40px 20px;
+            text-align: center;
+        }
+
+        .hero {
+            max-width: 600px;
+            margin-bottom: 40px;
+        }
+
+        h1 {
+            font-size: 2.5rem;
+            margin-bottom: 16px;
+            background: linear-gradient(90deg, #38bdf8, #818cf8);
+            -webkit-background-clip: text;
+            -webkit-text-fill-color: transparent;
+        }
+
+        .hero p {
+            color: var(--text-muted);
+            font-size: 1.1rem;
+        }
+
+        .form-card {
+            background-color: var(--card-bg);
+            padding: 30px;
+            border-radius: 16px;
+            width: 100%;
+            max-width: 450px;
+            box-shadow: 0 10px 25px rgba(0, 0, 0, 0.3);
+            text-align: left;
+            border: 1px solid #334155;
+        }
+
+        .form-card h2 {
+            margin-bottom: 20px;
+            font-size: 1.3rem;
+            text-align: center;
+        }
+
+        .form-group {
+            margin-bottom: 16px;
+        }
+
+        label {
+            display: block;
+            margin-bottom: 6px;
+            font-size: 0.9rem;
+            color: var(--text-muted);
+        }
+
+        input, textarea {
+            width: 100%;
+            padding: 12px;
+            border-radius: 8px;
+            border: 1px solid #475569;
+            background-color: #0f172a;
+            color: var(--text-main);
+            font-size: 1rem;
+            outline: none;
+            transition: border-color 0.2s;
+        }
+
+        input:focus, textarea:focus {
+            border-color: var(--accent);
+        }
+
+        textarea {
+            resize: vertical;
+            min-height: 100px;
+        }
+
+        button {
+            width: 100%;
+            padding: 14px;
+            background-color: var(--accent);
+            color: #0f172a;
+            border: none;
+            border-radius: 8px;
+            font-size: 1rem;
+            font-weight: 700;
+            cursor: pointer;
+            transition: background-color 0.2s, transform 0.1s;
+        }
+
+        button:hover {
+            background-color: var(--accent-hover);
+            color: #fff;
+        }
+
+        button:active {
+            transform: scale(0.98);
+        }
+
+        button:disabled {
+            background-color: #475569;
+            cursor: not-allowed;
+        }
+
+        #status {
+            margin-top: 15px;
+            text-align: center;
+            font-size: 0.95rem;
+            font-weight: 500;
+            display: none;
+        }
+
+        footer {
+            text-align: center;
+            padding: 20px;
+            color: var(--text-muted);
+            font-size: 0.85rem;
+            border-top: 1px solid #334155;
+        }
+    </style>
+</head>
+<body>
+
+    <header>
+        <a href="https://zimul.ru" class="logo">ZIMUL.RU</a>
+    </header>
+
+    <main>
+        <div class="hero">
+            <h1>Добро пожаловать на ZIMUL.RU</h1>
+            <p>Оставьте заявку или задайте вопрос — сообщение моментально поступит в наш Telegram.</p>
+        </div>
+
+        <div class="form-card">
+            <h2>Связаться с нами</h2>
+            <form id="tg-form">
+                <div class="form-group">
+                    <label for="name">Ваше имя</label>
+                    <input type="text" id="name" name="name" placeholder="Иван" required>
+                </div>
+                <div class="form-group">
+                    <label for="contact">Контакт (Telegram, телефон или email)</label>
+                    <input type="text" id="contact" name="contact" placeholder="@username или +7..." required>
+                </div>
+                <div class="form-group">
+                    <label for="message">Сообщение</label>
+                    <textarea id="message" name="message" placeholder="Опишите ваш вопрос или задачу..." required></textarea>
+                </div>
+                <button type="submit" id="submit-btn">Отправить заявку</button>
+                <div id="status"></div>
+            </form>
+        </div>
+    </main>
+
+    <footer>
+        &copy; 2026 ZIMUL.RU. Все права защищены.
+    </footer>
+
+    <script>
+        // НАСТРОЙКИ TELEGRAM БОТА
+        const BOT_TOKEN = '9041500745:AAExbn8Xh8liCRFzY5JG-EzACXJsSpcgxLU'; // Получить у @BotFather
+        const CHAT_ID = '1152922738';
+
+        const form = document.getElementById('tg-form');
+        const statusDiv = document.getElementById('status');
+        const submitBtn = document.getElementById('submit-btn');
+
+        form.addEventListener('submit', async function(e) {
+            e.preventDefault();
+
+            if (BOT_TOKEN === '9041500745:AAExbn8Xh8liCRFzY5JG-EzACXJsSpcgxLU' || !BOT_TOKEN) {
+                showStatus('Ошибка: не указан токен бота в коде страницы.', 'var(--error)');
+                return;
+            }
+
+            const name = document.getElementById('name').value.trim();
+            const contact = document.getElementById('contact').value.trim();
+            const message = document.getElementById('message').value.trim();
+
+            const text = `🌐 <b>Новая заявка с сайта zimul.ru</b>\n\n` +
+                         `👤 <b>Имя:</b> ${escapeHtml(name)}\n` +
+                         `📞 <b>Контакт:</b> ${escapeHtml(contact)}\n` +
+                         `💬 <b>Сообщение:</b>\n${escapeHtml(message)}`;
+
+            submitBtn.disabled = true;
+            submitBtn.textContent = 'Отправка...';
+
+            try {
+                const response = await fetch(`https://telegram.org{BOT_TOKEN}/sendMessage`, {
+                    method: 'POST',
+                    headers: {
+                        'Content-Type': 'application/json'
+                    },
+                    body: JSON.stringify({
+                        chat_id: CHAT_ID,
+                        text: text,
+                        parse_mode: 'HTML'
+                    })
+                });
+
+                const data = await response.json();
+
+                if (data.ok) {
+                    showStatus('✅ Сообщение успешно отправлено!', 'var(--success)');
+                    form.reset();
+                } else {
+                    showStatus(`❌ Ошибка Telegram: ${data.description}`, 'var(--error)');
+                }
+            } catch (error) {
+                showStatus('❌ Ошибка сети. Проверьте подключение.', 'var(--error)');
+            } finally {
+                submitBtn.disabled = false;
+                submitBtn.textContent = 'Отправить заявку';
+            }
+        });
+
+        function showStatus(msg, color) {
+            statusDiv.textContent = msg;
+            statusDiv.style.color = color;
+            statusDiv.style.display = 'block';
+        }
+
+        function escapeHtml(text) {
+            const map = { '&': '&amp;', '<': '&lt;', '>': '&gt;', '"': '&quot;', "'": '&#039;' };
+            return text.replace(/[&<>"']/g, function(m) { return map[m]; });
+        }
+    </script>
+</body>
+</html>
