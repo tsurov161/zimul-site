@@ -1,382 +1,503 @@
 <!DOCTYPE html>
 <html lang="ru">
 <head>
-    <meta charset="UTF-8">
-    <meta name="viewport" content="width=device-width, initial-scale=1.0">
-    <title>Установка систем безопасности и видеонаблюдения в Ингушетии | ЗИМУЛ</title>
-    <meta name="description" content="Профессиональный монтаж систем видеонаблюдения, сигнализации и безопасности под ключ в Назрани и Республике Ингушетия. Гарантия до 3 лет. ЗИМУЛ (ООО «Проксима»).">
-    <style>
-        :root {
-            --bg-gradient: linear-gradient(135deg, #f0f7ff 0%, #e3f2fd 50%, #f8fbff 100%);
-            --bg-card: #ffffff;
-            --accent: #0d8bf2;
-            --accent-hover: #0a6fc2;
-            --accent-soft: #e3f2fd;
-            --text-dark: #1a2b4a;
-            --text-muted: #5a6b85;
-            --border: #d6e6f7;
-            --shadow: 0 4px 20px rgba(13, 139, 242, 0.08);
-        }
-        * { margin: 0; padding: 0; box-sizing: border-box; }
-        body {
-            font-family: 'Inter', -apple-system, BlinkMacSystemFont, 'Segoe UI', Roboto, sans-serif;
-            background: var(--bg-gradient);
-            background-attachment: fixed;
-            color: var(--text-dark);
-            line-height: 1.6;
-        }
-        a { color: var(--accent); text-decoration: none; }
-        a:hover { color: var(--accent-hover); }
-        .container { max-width: 1200px; margin: 0 auto; padding: 0 20px; }
+<meta charset="UTF-8">
+<meta name="viewport" content="width=device-width, initial-scale=1.0">
+<title>Установка систем безопасности и видеонаблюдения в Ингушетии | ЗИМУЛ</title>
+<meta name="description" content="Профессиональный монтаж систем видеонаблюдения, сигнализации и безопасности под ключ в Назрани и Республике Ингушетия. Гарантия до 3 лет. ЗИМУЛ (ООО «Проксима»).">
+<style>
+:root{
+  --bg: linear-gradient(135deg,#f0f7ff 0%,#e3f2fd 50%,#f8fbff 100%);
+  --card:#fff; --accent:#0d8bf2; --accent-h:#0a6fc2; --soft:#e3f2fd;
+  --dark:#1a2b4a; --muted:#5a6b85; --border:#d6e6f7;
+  --shadow:0 4px 20px rgba(13,139,242,.08);
+}
+*{margin:0;padding:0;box-sizing:border-box}
+body{font-family:'Inter',-apple-system,BlinkMacSystemFont,'Segoe UI',Roboto,sans-serif;
+  background:var(--bg);background-attachment:fixed;color:var(--dark);line-height:1.6}
+a{color:var(--accent);text-decoration:none}
+a:hover{color:var(--accent-h)}
+.container{max-width:1200px;margin:0 auto;padding:0 20px}
 
-        header {
-            background: rgba(255, 255, 255, 0.92);
-            border-bottom: 1px solid var(--border);
-            padding: 15px 0;
-            position: sticky; top: 0; z-index: 100;
-            backdrop-filter: blur(12px);
-            box-shadow: 0 2px 15px rgba(0,0,0,0.04);
-        }
-        .header-inner { display: flex; justify-content: space-between; align-items: center; flex-wrap: wrap; gap: 15px; }
-        .logo { display: flex; align-items: center; gap: 12px; }
-        .logo-icon {
-            width: 48px; height: 48px;
-            background: linear-gradient(135deg, #0d8bf2, #4db8ff);
-            border-radius: 12px;
-            display: flex; align-items: center; justify-content: center;
-            font-weight: 800; font-size: 24px; color: #fff;
-            box-shadow: 0 4px 12px rgba(13, 139, 242, 0.3);
-        }
-        .logo-text h1 { font-size: 20px; font-weight: 800; letter-spacing: 1px; color: var(--text-dark); }
-        .logo-text p { font-size: 12px; color: var(--text-muted); }
-        .header-contacts { display: flex; align-items: center; gap: 20px; flex-wrap: wrap; }
-        .header-phone { font-size: 20px; font-weight: 700; color: var(--text-dark); }
-        .btn {
-            display: inline-block; background: var(--accent); color: #fff !important;
-            padding: 12px 24px; border-radius: 8px; font-weight: 600;
-            transition: 0.3s; border: none; cursor: pointer; text-align: center;
-            box-shadow: 0 4px 12px rgba(13, 139, 242, 0.25);
-        }
-        .btn:hover { background: var(--accent-hover); transform: translateY(-2px); }
-        .btn-outline { background: #fff; border: 1.5px solid var(--accent); color: var(--accent) !important; box-shadow: none; }
-        .btn-outline:hover { background: var(--accent-soft); }
+header{background:rgba(255,255,255,.92);border-bottom:1px solid var(--border);
+  padding:15px 0;position:sticky;top:0;z-index:100;backdrop-filter:blur(12px);
+  box-shadow:0 2px 15px rgba(0,0,0,.04)}
+.header-inner{display:flex;justify-content:space-between;align-items:center;flex-wrap:wrap;gap:15px}
+.logo{display:flex;align-items:center;gap:12px}
+.logo-icon{width:48px;height:48px;background:linear-gradient(135deg,#0d8bf2,#4db8ff);
+  border-radius:12px;display:flex;align-items:center;justify-content:center;
+  font-weight:800;font-size:24px;color:#fff;box-shadow:0 4px 12px rgba(13,139,242,.3)}
+.logo-text h1{font-size:20px;font-weight:800;letter-spacing:1px}
+.logo-text p{font-size:12px;color:var(--muted)}
+.header-contacts{display:flex;align-items:center;gap:20px;flex-wrap:wrap}
+.header-phone{font-size:20px;font-weight:700;color:var(--dark)}
+.btn{display:inline-block;background:var(--accent);color:#fff!important;padding:12px 24px;
+  border-radius:8px;font-weight:600;transition:.3s;border:none;cursor:pointer;text-align:center;
+  box-shadow:0 4px 12px rgba(13,139,242,.25)}
+.btn:hover{background:var(--accent-h);transform:translateY(-2px)}
+.btn-outline{background:#fff;border:1.5px solid var(--accent);color:var(--accent)!important;box-shadow:none}
+.btn-outline:hover{background:var(--soft)}
 
-        nav { background: #fff; border-bottom: 1px solid var(--border); padding: 12px 0; }
-        .nav-list { display: flex; gap: 25px; list-style: none; flex-wrap: wrap; }
-        .nav-list a { color: var(--text-muted); font-size: 14px; font-weight: 500; }
-        .nav-list a:hover { color: var(--accent); }
+nav{background:#fff;border-bottom:1px solid var(--border);padding:12px 0}
+.nav-list{display:flex;gap:22px;list-style:none;flex-wrap:wrap}
+.nav-list a{color:var(--muted);font-size:14px;font-weight:500}
+.nav-list a:hover{color:var(--accent)}
 
-        .hero {
-            padding: 80px 0 60px;
-            background: linear-gradient(135deg, #ffffff 0%, #e3f2fd 100%);
-            border-bottom: 1px solid var(--border);
-            position: relative; overflow: hidden;
-        }
-        .hero::before {
-            content: ''; position: absolute; top: -100px; right: -100px;
-            width: 400px; height: 400px;
-            background: radial-gradient(circle, rgba(13,139,242,0.12), transparent 70%);
-            border-radius: 50%;
-        }
-        .hero-badge {
-            display: inline-block; background: var(--accent-soft); color: var(--accent);
-            padding: 8px 16px; border-radius: 50px; font-size: 14px; font-weight: 500;
-            margin-bottom: 20px; border: 1px solid #b8dcff;
-        }
-        .hero h2 { font-size: 42px; line-height: 1.2; margin-bottom: 20px; max-width: 800px; }
-        .hero p { font-size: 18px; color: var(--text-muted); max-width: 600px; margin-bottom: 30px; }
-        .hero-buttons { display: flex; gap: 15px; flex-wrap: wrap; }
+.hero{padding:80px 0 60px;background:linear-gradient(135deg,#fff 0%,#e3f2fd 100%);
+  border-bottom:1px solid var(--border);position:relative;overflow:hidden}
+.hero::before{content:'';position:absolute;top:-100px;right:-100px;width:400px;height:400px;
+  background:radial-gradient(circle,rgba(13,139,242,.12),transparent 70%);border-radius:50%}
+.hero-badge{display:inline-block;background:var(--soft);color:var(--accent);padding:8px 16px;
+  border-radius:50px;font-size:14px;font-weight:500;margin-bottom:20px;border:1px solid #b8dcff}
+.hero h2{font-size:42px;line-height:1.2;margin-bottom:20px;max-width:800px}
+.hero p{font-size:18px;color:var(--muted);max-width:600px;margin-bottom:30px}
+.hero-buttons{display:flex;gap:15px;flex-wrap:wrap}
 
-        section { padding: 70px 0; border-bottom: 1px solid var(--border); }
-        .section-title { font-size: 32px; font-weight: 700; margin-bottom: 15px; }
-        .section-subtitle { color: var(--text-muted); font-size: 16px; margin-bottom: 40px; }
+section{padding:70px 0;border-bottom:1px solid var(--border)}
+.section-title{font-size:32px;font-weight:700;margin-bottom:15px}
+.section-subtitle{color:var(--muted);font-size:16px;margin-bottom:40px}
 
-        .grid-3 { display: grid; grid-template-columns: repeat(auto-fit, minmax(300px, 1fr)); gap: 25px; }
-        .card {
-            background: var(--bg-card); border: 1px solid var(--border); border-radius: 16px;
-            padding: 30px; transition: 0.3s; box-shadow: var(--shadow);
-        }
-        .card:hover { border-color: var(--accent); transform: translateY(-5px); }
-        .card-icon { font-size: 40px; margin-bottom: 15px; }
-        .card h3 { font-size: 20px; margin-bottom: 10px; }
-        .card p { color: var(--text-muted); font-size: 15px; margin-bottom: 15px; }
-        .price { font-size: 22px; font-weight: 700; color: var(--accent); }
+.grid-3{display:grid;grid-template-columns:repeat(auto-fit,minmax(300px,1fr));gap:25px}
+.card{background:var(--card);border:1px solid var(--border);border-radius:16px;padding:30px;
+  transition:.3s;box-shadow:var(--shadow)}
+.card:hover{border-color:var(--accent);transform:translateY(-5px)}
+.card-icon{font-size:40px;margin-bottom:15px}
+.card h3{font-size:20px;margin-bottom:10px}
+.card p{color:var(--muted);font-size:15px;margin-bottom:15px}
+.price{font-size:22px;font-weight:700;color:var(--accent)}
 
-        .price-list { list-style: none; background: #fff; border-radius: 16px; padding: 10px 30px; border: 1px solid var(--border); box-shadow: var(--shadow); }
-        .price-item { display: flex; justify-content: space-between; align-items: center; padding: 18px 0; border-bottom: 1px solid var(--border); flex-wrap: wrap; gap: 10px; }
-        .price-item:last-child { border-bottom: none; }
-        .price-item span:last-child { font-weight: 700; color: var(--accent); white-space: nowrap; }
+.catalog-grid{display:grid;grid-template-columns:repeat(auto-fit,minmax(280px,1fr));gap:25px}
+.catalog-card{background:#fff;border-radius:16px;overflow:hidden;border:1px solid var(--border);
+  box-shadow:var(--shadow);display:flex;flex-direction:column;transition:.3s}
+.catalog-card:hover{transform:translateY(-5px);border-color:var(--accent)}
+.catalog-img{width:100%;height:190px;background:linear-gradient(135deg,#e0f0ff,#c7e3ff);
+  display:flex;align-items:center;justify-content:center;font-size:48px}
+.catalog-body{padding:20px;display:flex;flex-direction:column;flex-grow:1}
+.catalog-card h4{font-size:17px;margin-bottom:8px}
+.specs{font-size:13px;color:var(--muted);margin-bottom:12px;line-height:1.5}
+.catalog-price{font-size:22px;font-weight:800;color:var(--accent);margin-bottom:14px}
+.catalog-card .btn{margin-top:auto;padding:10px 16px;font-size:14px}
 
-        .calc-box { background: #fff; border: 1px solid var(--border); border-radius: 20px; padding: 40px; max-width: 700px; margin: 0 auto; box-shadow: 0 10px 40px rgba(13, 139, 242, 0.1); }
-        .form-group { margin-bottom: 20px; }
-        .form-group label { display: block; margin-bottom: 8px; font-weight: 600; }
-        .form-group input, .form-group select { width: 100%; padding: 12px 15px; background: #f7fbff; border: 1.5px solid var(--border); border-radius: 10px; color: var(--text-dark); font-size: 16px; }
-        .form-group input:focus, .form-group select:focus { outline: none; border-color: var(--accent); background: #fff; }
+.include-grid{display:grid;grid-template-columns:repeat(auto-fit,minmax(250px,1fr));gap:20px}
+.include-item{background:#fff;border:1px solid var(--border);border-radius:14px;padding:22px;
+  display:flex;gap:14px;align-items:flex-start;box-shadow:var(--shadow)}
+.include-icon{width:42px;height:42px;background:var(--soft);border-radius:10px;
+  display:flex;align-items:center;justify-content:center;font-size:20px;flex-shrink:0}
+.include-item h4{font-size:15px;margin-bottom:5px}
+.include-item p{font-size:13px;color:var(--muted)}
 
-        .steps { display: grid; grid-template-columns: repeat(auto-fit, minmax(200px, 1fr)); gap: 20px; }
-        .step { background: #fff; border: 1px solid var(--border); border-radius: 16px; padding: 25px; box-shadow: var(--shadow); transition: 0.3s; }
-        .step:hover { transform: translateY(-3px); border-color: var(--accent); }
-        .step-num { font-size: 36px; font-weight: 800; color: var(--accent-soft); margin-bottom: 10px; }
-        .step h4 { font-size: 16px; margin-bottom: 8px; }
-        .step p { font-size: 14px; color: var(--text-muted); }
+.price-list{list-style:none;background:#fff;border-radius:16px;padding:10px 30px;
+  border:1px solid var(--border);box-shadow:var(--shadow)}
+.price-item{display:flex;justify-content:space-between;align-items:center;padding:18px 0;
+  border-bottom:1px solid var(--border);flex-wrap:wrap;gap:10px}
+.price-item:last-child{border-bottom:none}
+.price-item span:last-child{font-weight:700;color:var(--accent);white-space:nowrap}
 
-        .standards-grid { display: grid; grid-template-columns: repeat(auto-fit, minmax(280px, 1fr)); gap: 20px; }
-        .standard-item { background: #fff; border-left: 4px solid var(--accent); padding: 20px; border-radius: 0 12px 12px 0; box-shadow: var(--shadow); }
-        .standard-item h4 { margin-bottom: 8px; font-size: 16px; }
-        .standard-item p { font-size: 14px; color: var(--text-muted); }
+.calc-box{background:#fff;border:1px solid var(--border);border-radius:20px;padding:40px;
+  max-width:700px;margin:0 auto;box-shadow:0 10px 40px rgba(13,139,242,.1)}
+.form-group{margin-bottom:20px}
+.form-group label{display:block;margin-bottom:8px;font-weight:600}
+.form-group input,.form-group select{width:100%;padding:12px 15px;background:#f7fbff;
+  border:1.5px solid var(--border);border-radius:10px;color:var(--dark);font-size:16px}
+.form-group input:focus,.form-group select:focus{outline:none;border-color:var(--accent);background:#fff}
 
-        .include-grid { display: grid; grid-template-columns: repeat(auto-fit, minmax(250px, 1fr)); gap: 20px; }
-        .include-item { background: #fff; border: 1px solid var(--border); border-radius: 14px; padding: 22px; display: flex; gap: 14px; align-items: flex-start; box-shadow: var(--shadow); }
-        .include-icon { width: 42px; height: 42px; background: var(--accent-soft); border-radius: 10px; display: flex; align-items: center; justify-content: center; font-size: 20px; flex-shrink: 0; }
-        .include-item h4 { font-size: 15px; margin-bottom: 5px; }
-        .include-item p { font-size: 13px; color: var(--text-muted); }
+.steps{display:grid;grid-template-columns:repeat(auto-fit,minmax(200px,1fr));gap:20px}
+.step{background:#fff;border:1px solid var(--border);border-radius:16px;padding:25px;
+  box-shadow:var(--shadow);transition:.3s}
+.step:hover{transform:translateY(-3px);border-color:var(--accent)}
+.step-num{font-size:36px;font-weight:800;color:var(--soft);margin-bottom:10px}
+.step h4{font-size:16px;margin-bottom:8px}
+.step p{font-size:14px;color:var(--muted)}
 
-        /* Портфолио */
-        .portfolio-grid { display: grid; grid-template-columns: repeat(auto-fit, minmax(260px, 1fr)); gap: 25px; }
-        .portfolio-card { background: #fff; border-radius: 16px; overflow: hidden; border: 1px solid var(--border); box-shadow: var(--shadow); transition: 0.3s; }
-        .portfolio-card:hover { transform: translateY(-5px); border-color: var(--accent); }
-        .portfolio-img { width: 100%; height: 200px; background: linear-gradient(135deg, #dbeafe, #bfdbfe); display: flex; align-items: center; justify-content: center; color: var(--text-muted); font-size: 14px; font-weight: 500; }
-        .portfolio-card h4 { padding: 15px 15px 5px; font-size: 16px; }
-        .portfolio-card p { padding: 0 15px 15px; font-size: 14px; color: var(--text-muted); }
+.standards-grid{display:grid;grid-template-columns:repeat(auto-fit,minmax(280px,1fr));gap:20px}
+.standard-item{background:#fff;border-left:4px solid var(--accent);padding:20px;
+  border-radius:0 12px 12px 0;box-shadow:var(--shadow)}
+.standard-item h4{margin-bottom:8px;font-size:16px}
+.standard-item p{font-size:14px;color:var(--muted)}
 
-        /* Каталог камер */
-        .catalog-grid { display: grid; grid-template-columns: repeat(auto-fit, minmax(280px, 1fr)); gap: 25px; }
-        .catalog-card { background: #fff; border-radius: 16px; overflow: hidden; border: 1px solid var(--border); box-shadow: var(--shadow); display: flex; flex-direction: column; transition: 0.3s; }
-        .catalog-card:hover { transform: translateY(-5px); border-color: var(--accent); }
-        .catalog-img { width: 100%; height: 190px; background: linear-gradient(135deg, #e0f0ff, #c7e3ff); display: flex; align-items: center; justify-content: center; font-size: 48px; }
-        .catalog-body { padding: 20px; display: flex; flex-direction: column; flex-grow: 1; }
-        .catalog-card h4 { font-size: 17px; margin-bottom: 8px; }
-        .catalog-card .specs { font-size: 13px; color: var(--text-muted); margin-bottom: 12px; line-height: 1.5; }
-        .catalog-price { font-size: 22px; font-weight: 800; color: var(--accent); margin-bottom: 14px; }
-        .catalog-card .btn { margin-top: auto; padding: 10px 16px; font-size: 14px; }
+.portfolio-grid{display:grid;grid-template-columns:repeat(auto-fit,minmax(260px,1fr));gap:25px}
+.portfolio-card{background:#fff;border-radius:16px;overflow:hidden;border:1px solid var(--border);
+  box-shadow:var(--shadow);transition:.3s}
+.portfolio-card:hover{transform:translateY(-5px);border-color:var(--accent)}
+.portfolio-img{width:100%;height:200px;background:linear-gradient(135deg,#dbeafe,#bfdbfe);
+  display:flex;align-items:center;justify-content:center;color:var(--muted);font-size:14px;font-weight:500}
+.portfolio-card h4{padding:15px 15px 5px;font-size:16px}
+.portfolio-card p{padding:0 15px 15px;font-size:14px;color:var(--muted)}
 
-        .quality-grid { display: grid; grid-template-columns: repeat(auto-fit, minmax(250px, 1fr)); gap: 25px; margin-bottom: 30px; }
-        .quality-card { background: #fff; border-radius: 16px; overflow: hidden; border: 1px solid var(--border); box-shadow: var(--shadow); }
-        .quality-img { width: 100%; height: 180px; background: linear-gradient(135deg, #dbeafe, #bfdbfe); display: flex; align-items: center; justify-content: center; color: var(--text-muted); font-size: 14px; font-weight: 500; }
-        .quality-card h4 { padding: 15px; font-size: 16px; }
-        .quality-card p { padding: 0 15px 15px; font-size: 14px; color: var(--text-muted); }
+.quality-grid{display:grid;grid-template-columns:repeat(auto-fit,minmax(250px,1fr));gap:25px;margin-bottom:30px}
+.quality-card{background:#fff;border-radius:16px;overflow:hidden;border:1px solid var(--border);box-shadow:var(--shadow)}
+.quality-img{width:100%;height:180px;background:linear-gradient(135deg,#dbeafe,#bfdbfe);
+  display:flex;align-items:center;justify-content:center;color:var(--muted);font-size:14px}
+.quality-card h4{padding:15px;font-size:16px}
+.quality-card p{padding:0 15px 15px;font-size:14px;color:var(--muted)}
 
-        .faq-item { background: #fff; border: 1px solid var(--border); border-radius: 12px; margin-bottom: 12px; overflow: hidden; box-shadow: var(--shadow); }
-        .faq-item summary { padding: 18px 24px; font-weight: 600; cursor: pointer; color: var(--text-dark); list-style: none; display: flex; justify-content: space-between; align-items: center; }
-        .faq-item summary::-webkit-details-marker { display: none; }
-        .faq-item summary::after { content: '+'; font-size: 22px; color: var(--accent); }
-        .faq-item[open] summary::after { content: '−'; }
-        .faq-item p { padding: 0 24px 18px; color: var(--text-muted); font-size: 15px; }
+.faq-item{background:#fff;border:1px solid var(--border);border-radius:12px;margin-bottom:12px;
+  overflow:hidden;box-shadow:var(--shadow)}
+.faq-item summary{padding:18px 24px;font-weight:600;cursor:pointer;color:var(--dark);
+  list-style:none;display:flex;justify-content:space-between;align-items:center}
+.faq-item summary::-webkit-details-marker{display:none}
+.faq-item summary::after{content:'+';font-size:22px;color:var(--accent)}
+.faq-item[open] summary::after{content:'−'}
+.faq-item p{padding:0 24px 18px;color:var(--muted);font-size:15px}
 
-        .cta-section { background: linear-gradient(135deg, #e3f2fd, #ffffff); text-align: center; border-bottom: none; }
-        .cta-form { max-width: 500px; margin: 30px auto 0; background: #fff; padding: 30px; border-radius: 20px; border: 1px solid var(--border); box-shadow: 0 10px 40px rgba(13,139,242,0.1); }
-        .cta-form input { width: 100%; padding: 14px 16px; border: 1.5px solid var(--border); border-radius: 10px; font-size: 16px; margin-bottom: 15px; background: #f7fbff; color: var(--text-dark); }
-        .cta-form input:focus { outline: none; border-color: var(--accent); }
+.cta-section{background:linear-gradient(135deg,#e3f2fd,#fff);text-align:center;border-bottom:none}
+.cta-form{max-width:500px;margin:30px auto 0;background:#fff;padding:30px;border-radius:20px;
+  border:1px solid var(--border);box-shadow:0 10px 40px rgba(13,139,242,.1)}
+.cta-form input{width:100%;padding:14px 16px;border:1.5px solid var(--border);border-radius:10px;
+  font-size:16px;margin-bottom:15px;background:#f7fbff;color:var(--dark)}
+.cta-form input:focus{outline:none;border-color:var(--accent)}
 
-        footer { background: #fff; padding: 40px 0; border-top: 1px solid var(--border); font-size: 14px; color: var(--text-muted); }
-        .footer-inner { display: flex; justify-content: space-between; flex-wrap: wrap; gap: 20px; }
-        .footer-col h4 { color: var(--text-dark); margin-bottom: 12px; font-size: 16px; }
-        .footer-col ul { list-style: none; }
-        .footer-col ul li { margin-bottom: 8px; }
+footer{background:#fff;padding:40px 0;border-top:1px solid var(--border);font-size:14px;color:var(--muted)}
+.footer-inner{display:flex;justify-content:space-between;flex-wrap:wrap;gap:20px}
+.footer-col h4{color:var(--dark);margin-bottom:12px;font-size:16px}
+.footer-col ul{list-style:none}
+.footer-col ul li{margin-bottom:8px}
 
-        .float-tg {
-            position: fixed; bottom: 25px; right: 25px;
-            width: 60px; height: 60px; background: #229ED9; border-radius: 50%;
-            display: flex; align-items: center; justify-content: center;
-            box-shadow: 0 6px 20px rgba(34, 158, 217, 0.4);
-            z-index: 200; transition: 0.3s; font-size: 28px; color: #fff;
-        }
-        .float-tg:hover { transform: scale(1.1); background: #1b8ac0; color: #fff; }
+.float-buttons{position:fixed;bottom:25px;right:25px;display:flex;flex-direction:column;gap:12px;z-index:200}
+.float-btn{width:56px;height:56px;border-radius:50%;display:flex;align-items:center;justify-content:center;
+  box-shadow:0 6px 20px rgba(0,0,0,.2);transition:.3s;font-size:26px;color:#fff}
+.float-btn:hover{transform:scale(1.1);color:#fff}
+.float-tg{background:#229ED9;box-shadow:0 6px 20px rgba(34,158,217,.4)}
+.float-wa{background:#25D366;box-shadow:0 6px 20px rgba(37,211,102,.4)}
 
-        .modal { display: none; position: fixed; top: 0; left: 0; right: 0; bottom: 0; background: rgba(26, 43, 74, 0.5); z-index: 1000; align-items: center; justify-content: center; padding: 20px; backdrop-filter: blur(4px); }
-        .modal.active { display: flex; }
-        .modal-content { background: #fff; border: 1px solid var(--border); border-radius: 20px; padding: 40px; max-width: 500px; width: 100%; text-align: center; position: relative; box-shadow: 0 20px 60px rgba(0,0,0,0.2); }
-        .modal-close { position: absolute; top: 15px; right: 20px; font-size: 28px; cursor: pointer; color: var(--text-muted); background: none; border: none; }
+.modal{display:none;position:fixed;inset:0;background:rgba(26,43,74,.5);z-index:1000;
+  align-items:center;justify-content:center;padding:20px;backdrop-filter:blur(4px)}
+.modal.active{display:flex}
+.modal-content{background:#fff;border:1px solid var(--border);border-radius:20px;padding:40px;
+  max-width:500px;width:100%;text-align:center;position:relative;box-shadow:0 20px 60px rgba(0,0,0,.2)}
+.modal-close{position:absolute;top:15px;right:20px;font-size:28px;cursor:pointer;color:var(--muted);
+  background:none;border:none}
 
-        @media (max-width: 768px) {
-            .hero h2 { font-size: 28px; }
-            .section-title { font-size: 24px; }
-            .header-inner { flex-direction: column; align-items: flex-start; }
-            .header-contacts { width: 100%; justify-content: space-between; }
-            .price-item { flex-direction: column; align-items: flex-start; }
-        }
-    </style>
+@media(max-width:768px){
+  .hero h2{font-size:28px}.section-title{font-size:24px}
+  .header-inner{flex-direction:column;align-items:flex-start}
+  .header-contacts{width:100%;justify-content:space-between}
+  .price-item{flex-direction:column;align-items:flex-start}
+}
+</style>
 </head>
 <body>
 
-    <!-- ШАПКА -->
-    <header>
-        <div class="container header-inner">
-            <div class="logo">
-                <div class="logo-icon">З</div>
-                <div class="logo-text">
-                    <h1>ЗИМУЛ</h1>
-                    <p>ООО «Проксима» · Назрань, ул. Муталиева, 35</p>
-                </div>
-            </div>
-            <div class="header-contacts">
-                <a href="tel:+79626378880" class="header-phone">+7 (962) 637-88-80</a>
-                <a href="#calculator" class="btn">Рассчитать смету</a>
-            </div>
-        </div>
-    </header>
+<header>
+  <div class="container header-inner">
+    <div class="logo">
+      <div class="logo-icon">З</div>
+      <div class="logo-text">
+        <h1>ЗИМУЛ</h1>
+        <p>ООО «Проксима» · Назрань, ул. Муталиева, 35</p>
+      </div>
+    </div>
+    <div class="header-contacts">
+      <a href="tel:+79626378880" class="header-phone">+7 (962) 637-88-80</a>
+      <a href="#calculator" class="btn">Рассчитать смету</a>
+    </div>
+  </div>
+</header>
 
-    <!-- НАВИГАЦИЯ -->
-    <nav>
-        <div class="container">
-            <ul class="nav-list">
-                <li><a href="#services">Услуги</a></li>
-                <li><a href="#catalog">Камеры</a></li>
-                <li><a href="#prices">Прайс-лист</a></li>
-                <li><a href="#calculator">Калькулятор</a></li>
-                <li><a href="#portfolio">Наши работы</a></li>
-                <li><a href="#steps">Этапы</a></li>
-                <li><a href="#standards">Стандарты</a></li>
-                <li><a href="#faq">Вопросы</a></li>
-                <li><a href="#contact">Контакты</a></li>
-            </ul>
-        </div>
-    </nav>
+<nav>
+  <div class="container">
+    <ul class="nav-list">
+      <li><a href="#services">Услуги</a></li>
+      <li><a href="#catalog">Камеры</a></li>
+      <li><a href="#prices">Прайс-лист</a></li>
+      <li><a href="#calculator">Калькулятор</a></li>
+      <li><a href="#portfolio">Наши работы</a></li>
+      <li><a href="#steps">Этапы</a></li>
+      <li><a href="#standards">Стандарты</a></li>
+      <li><a href="#faq">Вопросы</a></li>
+      <li><a href="#contact">Контакты</a></li>
+    </ul>
+  </div>
+</nav>
 
-    <!-- ГЕРОЙ -->
-    <section class="hero">
-        <div class="container">
-            <div class="hero-badge">Работаем по всей Республике Ингушетия · Договор и гарантия до 3 лет</div>
-            <h2>Профессиональная установка видеонаблюдения и систем безопасности под ключ в Назрани</h2>
-            <p>Магазин и монтаж систем безопасности «ЗИМУЛ» — проверенные решения для дома, офиса, магазина и производства. Более 10 лет опыта.</p>
-            <div class="hero-buttons">
-                <a href="#calculator" class="btn">Бесплатный вызов инженера</a>
-                <a href="#prices" class="btn btn-outline">Смотреть цены</a>
-            </div>
-        </div>
-    </section>
+<section class="hero">
+  <div class="container">
+    <div class="hero-badge">Работаем по всей Республике Ингушетия · Договор и гарантия до 3 лет</div>
+    <h2>Профессиональная установка видеонаблюдения и систем безопасности под ключ в Назрани</h2>
+    <p>Магазин и монтаж систем безопасности «ЗИМУЛ» — проверенные решения для дома, офиса, магазина и производства. Более 10 лет опыта.</p>
+    <div class="hero-buttons">
+      <a href="#calculator" class="btn">Бесплатный вызов инженера</a>
+      <a href="#prices" class="btn btn-outline">Смотреть цены</a>
+    </div>
+  </div>
+</section>
 
-    <!-- ЦИФРЫ -->
-    <section id="stats" style="padding: 40px 0;">
-        <div class="container">
-            <div class="grid-3" style="grid-template-columns: repeat(auto-fit, minmax(180px, 1fr)); text-align:center;">
-                <div><div style="font-size:36px; font-weight:800; color:var(--accent);">10+</div><p style="color:var(--text-muted);">лет опыта</p></div>
-                <div><div style="font-size:36px; font-weight:800; color:var(--accent);">500+</div><p style="color:var(--text-muted);">объектов сдано</p></div>
-                <div><div style="font-size:36px; font-weight:800; color:var(--accent);">3000+</div><p style="color:var(--text-muted);">камер установлено</p></div>
-                <div><div style="font-size:36px; font-weight:800; color:var(--accent);">3 года</div><p style="color:var(--text-muted);">гарантия</p></div>
-            </div>
-        </div>
-    </section>
+<section id="stats" style="padding:40px 0">
+  <div class="container">
+    <div class="grid-3" style="grid-template-columns:repeat(auto-fit,minmax(180px,1fr));text-align:center">
+      <div><div style="font-size:36px;font-weight:800;color:var(--accent)">10+</div><p style="color:var(--muted)">лет опыта</p></div>
+      <div><div style="font-size:36px;font-weight:800;color:var(--accent)">500+</div><p style="color:var(--muted)">объектов сдано</p></div>
+      <div><div style="font-size:36px;font-weight:800;color:var(--accent)">3000+</div><p style="color:var(--muted)">камер установлено</p></div>
+      <div><div style="font-size:36px;font-weight:800;color:var(--accent)">3 года</div><p style="color:var(--muted)">гарантия</p></div>
+    </div>
+  </div>
+</section>
 
-    <!-- УСЛУГИ -->
-    <section id="services">
-        <div class="container">
-            <h2 class="section-title">Проверенные решения для каждого объекта</h2>
-            <p class="section-subtitle">Подберем оборудование и смонтируем систему под задачи вашего бизнеса или дома</p>
-            <div class="grid-3">
-                <div class="card"><div class="card-icon">🏭</div><h3>Производство и склады</h3><p>Комплексная охрана складских и производственных помещений, контроль периметра и рабочих зон.</p><div class="price">от 9 000 ₽</div></div>
-                <div class="card"><div class="card-icon">🏠</div><h3>Частные дома и квартиры</h3><p>Уютная и незаметная система видеонаблюдения с удаленным доступом со смартфона.</p><div class="price">от 7 500 ₽</div></div>
-                <div class="card"><div class="card-icon">🏢</div><h3>Офисы и магазины</h3><p>Контроль кассовых зон, входных групп и торговых залов. Интеграция с сигнализацией.</p><div class="price">от 8 500 ₽</div></div>
-                <div class="card"><div class="card-icon">🔔</div><h3>Охранная сигнализация</h3><p>Датчики движения, открытия дверей, сирены и вывод на пульт охраны.</p><div class="price">от 6 000 ₽</div></div>
-                <div class="card"><div class="card-icon">🔒</div><h3>СКУД (контроль доступа)</h3><p>Электронные замки, турникеты, биометрические считыватели для офисов и объектов.</p><div class="price">от 12 000 ₽</div></div>
-                <div class="card"><div class="card-icon">🛠️</div><h3>Обслуживание систем</h3><p>Ремонт, чистка камер, обновление ПО, настройка архива и удаленного доступа.</p><div class="price">от 2 500 ₽</div></div>
-            </div>
-        </div>
-    </section>
+<section id="services">
+  <div class="container">
+    <h2 class="section-title">Проверенные решения для каждого объекта</h2>
+    <p class="section-subtitle">Подберем оборудование и смонтируем систему под задачи вашего бизнеса или дома</p>
+    <div class="grid-3">
+      <div class="card"><div class="card-icon">🏭</div><h3>Производство и склады</h3><p>Комплексная охрана складских и производственных помещений, контроль периметра и рабочих зон.</p><div class="price">от 9 000 ₽</div></div>
+      <div class="card"><div class="card-icon">🏠</div><h3>Частные дома и квартиры</h3><p>Уютная и незаметная система видеонаблюдения с удаленным доступом со смартфона.</p><div class="price">от 7 500 ₽</div></div>
+      <div class="card"><div class="card-icon">🏢</div><h3>Офисы и магазины</h3><p>Контроль кассовых зон, входных групп и торговых залов. Интеграция с сигнализацией.</p><div class="price">от 8 500 ₽</div></div>
+      <div class="card"><div class="card-icon">🔔</div><h3>Охранная сигнализация</h3><p>Датчики движения, открытия дверей, сирены и вывод на пульт охраны.</p><div class="price">от 6 000 ₽</div></div>
+      <div class="card"><div class="card-icon">🔒</div><h3>СКУД (контроль доступа)</h3><p>Электронные замки, турникеты, биометрические считыватели для офисов и объектов.</p><div class="price">от 12 000 ₽</div></div>
+      <div class="card"><div class="card-icon">🛠️</div><h3>Обслуживание систем</h3><p>Ремонт, чистка камер, обновление ПО, настройка архива и удаленного доступа.</p><div class="price">от 2 500 ₽</div></div>
+    </div>
+  </div>
+</section>
 
-    <!-- КАТАЛОГ КАМЕР -->
-    <section id="catalog">
-        <div class="container">
-            <h2 class="section-title">Модели камер в продаже</h2>
-            <p class="section-subtitle">Популярные модели в наличии — подберем под ваш объект и бюджет</p>
-            <div class="catalog-grid">
-                <div class="catalog-card">
-                    <div class="catalog-img">📹</div>
-                    <div class="catalog-body">
-                        <h4>Уличная IP-камера 2MP</h4>
-                        <div class="specs">Full HD, ночная съемка до 30м, IP67, детекция движения</div>
-                        <div class="catalog-price">от 4 500 ₽</div>
-                        <button class="btn" onclick="orderCamera('Уличная IP-камера 2MP')">Заказать</button>
-                    </div>
-                </div>
-                <div class="catalog-card">
-                    <div class="catalog-img">🎥</div>
-                    <div class="catalog-body">
-                        <h4>Уличная IP-камера 4MP</h4>
-                        <div class="specs">2K, цветная ночная съемка, антивандальный корпус</div>
-                        <div class="catalog-price">от 6 800 ₽</div>
-                        <button class="btn" onclick="orderCamera('Уличная IP-камера 4MP')">Заказать</button>
-                    </div>
-                </div>
-                <div class="catalog-card">
-                    <div class="catalog-img">📷</div>
-                    <div class="catalog-body">
-                        <h4>Внутренняя купольная камера</h4>
-                        <div class="specs">2MP, широкий угол 110°, бесшумная, для офисов и магазинов</div>
-                        <div class="catalog-price">от 3 200 ₽</div>
-                        <button class="btn" onclick="orderCamera('Внутренняя купольная камера')">Заказать</button>
-                    </div>
-                </div>
-                <div class="catalog-card">
-                    <div class="catalog-img">📡</div>
-                    <div class="catalog-body">
-                        <h4>Wi-Fi камера P2P</h4>
-                        <div class="specs">2MP, поворот 360°, просмотр с телефона, двусторонний звук</div>
-                        <div class="catalog-price">от 3 800 ₽</div>
-                        <button class="btn" onclick="orderCamera('Wi-Fi камера P2P')">Заказать</button>
-                    </div>
-                </div>
-                <div class="catalog-card">
-                    <div class="catalog-img">🔄</div>
-                    <div class="catalog-body">
-                        <h4>PTZ поворотная камера</h4>
-                        <div class="specs">4MP, зум 10x, автоматическое слежение, уличная</div>
-                        <div class="catalog-price">от 12 500 ₽</div>
-                        <button class="btn" onclick="orderCamera('PTZ поворотная камера')">Заказать</button>
-                    </div>
-                </div>
-                <div class="catalog-card">
-                    <div class="catalog-img">💾</div>
-                    <div class="catalog-body">
-                        <h4>Видеорегистратор 8 каналов</h4>
-                        <div class="specs">Поддержка IP и аналоговых камер, H.265, до 8 ТБ</div>
-                        <div class="catalog-price">от 5 500 ₽</div>
-                        <button class="btn" onclick="orderCamera('Видеорегистратор 8 каналов')">Заказать</button>
-                    </div>
-                </div>
-            </div>
-        </div>
-    </section>
+<section id="catalog">
+  <div class="container">
+    <h2 class="section-title">Модели камер в продаже</h2>
+    <p class="section-subtitle">Популярные модели в наличии — подберем под ваш объект и бюджет</p>
+    <div class="catalog-grid">
+      <div class="catalog-card"><div class="catalog-img">📹</div><div class="catalog-body"><h4>Уличная IP-камера 2MP</h4><div class="specs">Full HD, ночная съемка до 30 м, IP67, детекция движения</div><div class="catalog-price">от 4 500 ₽</div><button class="btn" onclick="orderCamera('Уличная IP-камера 2MP')">Заказать</button></div></div>
+      <div class="catalog-card"><div class="catalog-img">🎥</div><div class="catalog-body"><h4>Уличная IP-камера 4MP</h4><div class="specs">2K, цветная ночная съемка, антивандальный корпус</div><div class="catalog-price">от 6 800 ₽</div><button class="btn" onclick="orderCamera('Уличная IP-камера 4MP')">Заказать</button></div></div>
+      <div class="catalog-card"><div class="catalog-img">📷</div><div class="catalog-body"><h4>Внутренняя купольная камера</h4><div class="specs">2MP, широкий угол 110°, бесшумная, для офисов и магазинов</div><div class="catalog-price">от 3 200 ₽</div><button class="btn" onclick="orderCamera('Внутренняя купольная камера')">Заказать</button></div></div>
+      <div class="catalog-card"><div class="catalog-img">📡</div><div class="catalog-body"><h4>Wi-Fi камера P2P</h4><div class="specs">2MP, поворот 360°, просмотр с телефона, двусторонний звук</div><div class="catalog-price">от 3 800 ₽</div><button class="btn" onclick="orderCamera('Wi-Fi камера P2P')">Заказать</button></div></div>
+      <div class="catalog-card"><div class="catalog-img">🔄</div><div class="catalog-body"><h4>PTZ поворотная камера</h4><div class="specs">4MP, зум 10x, автоматическое слежение, уличная</div><div class="catalog-price">от 12 500 ₽</div><button class="btn" onclick="orderCamera('PTZ поворотная камера')">Заказать</button></div></div>
+      <div class="catalog-card"><div class="catalog-img">💾</div><div class="catalog-body"><h4>Видеорегистратор 8 каналов</h4><div class="specs">Поддержка IP и аналоговых камер, H.265, до 8 ТБ</div><div class="catalog-price">от 5 500 ₽</div><button class="btn" onclick="orderCamera('Видеорегистратор 8 каналов')">Заказать</button></div></div>
+    </div>
+  </div>
+</section>
 
-    <!-- ЧТО ВХОДИТ -->
-    <section id="include">
-        <div class="container">
-            <h2 class="section-title">Что включает установка под ключ</h2>
-            <p class="section-subtitle">Полный цикл работ — от монтажа камер до настройки удаленного доступа</p>
-            <div class="include-grid">
-                <div class="include-item"><div class="include-icon">📷</div><div><h4>Монтаж камер</h4><p>Установка камер на оптимальной высоте с учетом типа объекта и зоны обзора.</p></div></div>
-                <div class="include-item"><div class="include-icon">⚙️</div><div><h4>Настройка</h4><p>Подключение питания и кабелей, синхронизация с регистратором или облаком, права доступа.</p></div></div>
-                <div class="include-item"><div class="include-icon">💾</div><div><h4>Монтаж видеорегистратора</h4><p>Установка оборудования, подключение жесткого диска, настройка архива записей.</p></div></div>
-                <div class="include-item"><div class="include-icon">🔋</div><div><h4>Блок питания и ИБП</h4><p>Подключение бесперебойного питания и аккумуляторов для стабильной работы системы.</p></div></div>
-            </div>
-        </div>
-    </section>
+<section id="include">
+  <div class="container">
+    <h2 class="section-title">Что включает установка под ключ</h2>
+    <p class="section-subtitle">Полный цикл работ — от монтажа камер до настройки удаленного доступа</p>
+    <div class="include-grid">
+      <div class="include-item"><div class="include-icon">📷</div><div><h4>Монтаж камер</h4><p>Установка камер на оптимальной высоте с учетом типа объекта и зоны обзора.</p></div></div>
+      <div class="include-item"><div class="include-icon">⚙️</div><div><h4>Настройка</h4><p>Подключение питания и кабелей, синхронизация с регистратором или облаком, права доступа.</p></div></div>
+      <div class="include-item"><div class="include-icon">💾</div><div><h4>Монтаж видеорегистратора</h4><p>Установка оборудования, подключение жесткого диска, настройка архива записей.</p></div></div>
+      <div class="include-item"><div class="include-icon">🔋</div><div><h4>Блок питания и ИБП</h4><p>Подключение бесперебойного питания и аккумуляторов для стабильной работы системы.</p></div></div>
+    </div>
+  </div>
+</section>
 
-    <!-- ПРАЙС -->
-    <section id="prices">
-        <div class="container">
-            <h2 class="section-title">Стоимость монтажа</h2>
-            <p class="section-subtitle">Прайс-лист на установку видеонаблюдения и сопутствующих систем</p>
-            <ul class="price-list">
-                <li class="price-item"><span>Монтаж аналоговой камеры видеонаблюдения</span><span>от 2 500 ₽</span></li>
-                <li class="price-item"><span>Установка и настройка 4/8-канального видеорегистратора</span><span>от 2 000 ₽</span></li>
-                <li class="price-item"><span>Установка и настройка 16/32-канального видеорегистратора</span><span>от 2 500 ₽</span></li>
-                <li class="price-item"><span>Установка дополнительной подсветки (прожектор)</span><span>от 1 200 ₽</span></li>
-                <li class="price-item"><span>Монтаж блока питания</span><span>от 700 ₽</span></li>
-                <li class="price-item"><span>Монтаж и настройка беспроводной Wi-Fi камеры (P2P)</span><span>от 2 000 ₽</span></li>
-                <li class="price-item"><span>Установка и настройка видеосервера</span><span>от 3 000 ₽</span></li>
-                <li class="price-item"><span>Установка и подключение коммутатора</span><span>от 800 ₽</span></li>
-                <li class="price-item"><span>Монтаж IP-камеры (с настройкой)</span><span>от 3 000 ₽</span></li>
-                <li class="price-item"><span>Прокладка кабеля в гофре/трубе (за метр)</span><span>от 80 ₽</span></li>
-            </ul>
-        </div>
-    </section>
+<section id="prices">
+  <div class="container">
+    <h2 class="section-title">Стоимость монтажа</h2>
+    <p class="section-subtitle">Прайс-лист на установку видеонаблюдения и сопутствующих систем</p>
+    <ul class="price-list">
+      <li class="price-item"><span>Монтаж аналоговой камеры видеонаблюдения</span><span>от 2 500 ₽</span></li>
+      <li class="price-item"><span>Установка и настройка 4/8-канального видеорегистратора</span><span>от 2 000 ₽</span></li>
+      <li class="price-item"><span>Установка и настройка 16/32-канального видеорегистратора</span><span>от 2 500 ₽</span></li>
+      <li class="price-item"><span>Установка дополнительной подсветки (прожектор)</span><span>от 1 200 ₽</span></li>
+      <li class="price-item"><span>Монтаж блока питания</span><span>от 700 ₽</span></li>
+      <li class="price-item"><span>Монтаж и настройка беспроводной Wi-Fi камеры (P2P)</span><span>от 2 000 ₽</span></li>
+      <li class="price-item"><span>Установка и настройка видеосервера</span><span>от 3 000 ₽</span></li>
+      <li class="price-item"><span>Установка и подключение коммутатора</span><span>от 800 ₽</span></li>
+      <li class="price-item"><span>Монтаж IP-камеры (с настройкой)</span><span>от 3 000 ₽</span></li>
+      <li class="price-item"><span>Прокладка кабеля в гофре/трубе (за метр)</span><span>от 80 ₽</span></li>
+    </ul>
+  </div>
+</section>
 
-    <!-- КАЛЬКУЛЯТОР -->
-    <section id="calculator">
-        <div class="container">
-            <h2 class="section-title" style="text-align:center;">Калькулятор оценки бюджета</h2>
-            <p class="section-subtitle" style="text-align:center;">Ответьте на несколько вопросов — мы подготовим предварительный расчет</p>
-            <div class="calc-box">
-                <form id="calcForm">
-                    <div class="form-group"><label for="outdoorCam">Количество уличных камер</
+<section id="calculator">
+  <div class="container">
+    <h2 class="section-title" style="text-align:center">Калькулятор оценки бюджета</h2>
+    <p class="section-subtitle" style="text-align:center">Ответьте на несколько вопросов — мы подготовим предварительный расчет</p>
+    <div class="calc-box">
+      <form id="calcForm">
+        <div class="form-group"><label for="outdoorCam">Количество уличных камер</label><input type="number" id="outdoorCam" min="0" value="2"></div>
+        <div class="form-group"><label for="indoorCam">Количество внутренних камер</label><input type="number" id="indoorCam" min="0" value="4"></div>
+        <div class="form-group"><label for="storageDays">Сколько дней хранить запись?</label>
+          <select id="storageDays"><option value="7">7 дней</option><option value="14" selected>14 дней</option><option value="30">30 дней</option><option value="60">60 дней</option></select>
+        </div>
+        <div class="form-group"><label for="features">Какие функции вам нужны?</label>
+          <select id="features">
+            <option value="basic">Только запись и просмотр</option>
+            <option value="mobile" selected>Просмотр с телефона</option>
+            <option value="motion">Детекция движения и уведомления</option>
+            <option value="full">Полный комплект (детекция + облако + звук)</option>
+          </select>
+        </div>
+        <button type="submit" class="btn" style="width:100%">Рассчитать смету</button>
+      </form>
+    </div>
+  </div>
+</section>
+
+<section id="portfolio">
+  <div class="container">
+    <h2 class="section-title">Наши работы</h2>
+    <p class="section-subtitle">Примеры объектов, где мы установили и настроили системы безопасности</p>
+    <div class="portfolio-grid">
+      <div class="portfolio-card"><div class="portfolio-img">[Фото объекта 1]</div><h4>Складской комплекс, Назрань</h4><p>16 уличных IP-камер, видеорегистратор 16 каналов, архив 30 дней.</p></div>
+      <div class="portfolio-card"><div class="portfolio-img">[Фото объекта 2]</div><h4>Частный дом, Магас</h4><p>8 камер по периметру, удаленный доступ со смартфонов, датчики движения.</p></div>
+      <div class="portfolio-card"><div class="portfolio-img">[Фото объекта 3]</div><h4>Магазин, Назрань</h4><p>6 камер, контроль кассовой зоны и входа, ночная подсветка.</p></div>
+      <div class="portfolio-card"><div class="portfolio-img">[Фото объекта 4]</div><h4>Офис, Карабулак</h4><p>СКУД + 4 камеры внутреннего наблюдения, интеграция с сигнализацией.</p></div>
+    </div>
+  </div>
+</section>
+
+<section id="steps">
+  <div class="container">
+    <h2 class="section-title">Этапы сотрудничества с клиентом</h2>
+    <p class="section-subtitle">От заявки до запуска системы — прозрачный процесс</p>
+    <div class="steps">
+      <div class="step"><div class="step-num">01</div><h4>Заявка на установку</h4><p>Оставляете заявку на сайте или звоните нам.</p></div>
+      <div class="step"><div class="step-num">02</div><h4>Консультация и выезд</h4><p>Бесплатный выезд специалиста на объект для оценки.</p></div>
+      <div class="step"><div class="step-num">03</div><h4>ТЗ и смета</h4><p>Прорабатываем техническое задание и согласовываем смету.</p></div>
+      <div class="step"><div class="step-num">04</div><h4>Договор</h4><p>Подписываем договор с гарантией до 3 лет.</p></div>
+      <div class="step"><div class="step-num">05</div><h4>Монтаж и запуск</h4><p>Выполняем монтаж, настраиваем и вводим в эксплуатацию.</p></div>
+    </div>
+  </div>
+</section>
+
+<section id="standards">
+  <div class="container">
+    <h2 class="section-title">Стандарты монтажа видеонаблюдения</h2>
+    <p class="section-subtitle">Мы не делаем «на скорую руку» — соблюдаем технические нормы</p>
+    <div class="standards-grid">
+      <div class="standard-item"><h4>Аккуратный монтаж</h4><p>Можем установить камеры, подходящие под цвет интерьера или фасада.</p></div>
+      <div class="standard-item"><h4>Защита кабеля</h4><p>Укладываем кабель в металлопластиковую трубу для долголетия системы.</p></div>
+      <div class="standard-item"><h4>Компактный архив</h4><p>Устанавливаем архив в компактный антивандальный ящик.</p></div>
+      <div class="standard-item"><h4>Защита от замыканий</h4><p>Используем оборудование с защитой от коротких замыканий.</p></div>
+      <div class="standard-item"><h4>Цельный кабель</h4><p>Монтируем только цельный кабель, без скруток и узлов!</p></div>
+      <div class="standard-item"><h4>Медная продукция</h4><p>Используем только безопасную и надежную кабельную продукцию из меди.</p></div>
+      <div class="standard-item"><h4>Антивандальные коробки</h4><p>Монтируем видеокамеры в антивандальные коммуникационные коробки.</p></div>
+      <div class="standard-item"><h4>Удаленный доступ</h4><p>Настраиваем просмотр видео с камер на телефоне и компьютере.</p></div>
+    </div>
+  </div>
+</section>
+
+<section id="quality">
+  <div class="container">
+    <h2 class="section-title">Качество видео</h2>
+    <p class="section-subtitle">Чем новее технологии камеры, тем четче и яснее изображение.</p>
+    <div class="quality-grid">
+      <div class="quality-card"><div class="quality-img">[Фото: старое поколение 720p]</div><h4>Старое поколение (720p)</h4><p>Размытые детали, плохая видимость в темноте.</p></div>
+      <div class="quality-card"><div class="quality-img">[Фото: новое поколение 2MP]</div><h4>Среднее качество (2MP Full HD)</h4><p>Четкая картинка днем, хорошая детализация.</p></div>
+      <div class="quality-card"><div class="quality-img">[Фото: новое поколение 4K]</div><h4>Новое поколение (4K / 8MP)</h4><p>Максимальная детализация, цветная ночная съемка.</p></div>
+    </div>
+  </div>
+</section>
+
+<section id="faq">
+  <div class="container">
+    <h2 class="section-title">Частые вопросы</h2>
+    <p class="section-subtitle">Ответы на то, что спрашивают чаще всего</p>
+    <details class="faq-item"><summary>Сколько времени занимает установка?</summary><p>Стандартный комплект из 4–8 камер — 1 день. Крупные объекты — от 2 до 5 дней.</p></details>
+    <details class="faq-item"><summary>Даете ли вы гарантию?</summary><p>Да, на монтаж и оборудование — до 3 лет по договору.</p></details>
+    <details class="faq-item"><summary>Можно ли смотреть видео с телефона?</summary><p>Да, настраиваем удаленный доступ через приложение на смартфоне и компьютере.</p></details>
+    <details class="faq-item"><summary>Выезжает ли инженер бесплатно?</summary><p>Да, в черте города выезд специалиста для оценки объекта бесплатный.</p></details>
+  </div>
+</section>
+
+<section id="contact" class="cta-section">
+  <div class="container">
+    <h2 class="section-title">Консультация</h2>
+    <p class="section-subtitle">Оставьте заявку — подберем оборудование и рассчитаем стоимость</p>
+    <form class="cta-form" id="contactForm">
+      <input type="text" id="clientName" placeholder="Ваше имя" required>
+      <input type="tel" id="clientPhone" placeholder="Ваш телефон" required>
+      <button type="submit" class="btn" style="width:100%">Отправить заявку</button>
+    </form>
+    <p style="margin-top:20px;color:var(--muted)">Или позвоните: <a href="tel:+79626378880">+7 (962) 637-88-80</a></p>
+  </div>
+</section>
+
+<footer>
+  <div class="container footer-inner">
+    <div class="footer-col"><h4>ЗИМУЛ | ООО «Проксима»</h4><p>Магазин и монтаж систем безопасности</p><p>Назрань, ул. Муталиева, 35</p></div>
+    <div class="footer-col"><h4>Контакты</h4><ul><li><a href="tel:+79626378880">+7 (962) 637-88-80</a></li><li><a href="mailto:info@zimul.ru">info@zimul.ru</a></li><li>Пн–Вс: 9:00 – 20:00</li></ul></div>
+    <div class="footer-col"><h4>Регион работы</h4><p>Работаем по всей Республике Ингушетия</p><p>Договор и гарантия до 3 лет</p></div>
+  </div>
+  <div class="container" style="margin-top:30px;padding-top:20px;border-top:1px solid var(--border);text-align:center;font-size:12px">© 2024 ЗИМУЛ. Все права защищены.</div>
+</footer>
+
+<!-- Плавающие кнопки -->
+<div class="float-buttons">
+  <a href="https://wa.me/79626378880" target="_blank" class="float-btn float-wa" title="Написать в WhatsApp">💬</a>
+  <a href="https://t.me/ВАШ_НИК_БОТА" target="_blank" class="float-btn float-tg" title="Написать в Telegram">✈️</a>
+</div>
+
+<!-- Модалка калькулятора -->
+<div class="modal" id="calcModal">
+  <div class="modal-content">
+    <button class="modal-close" onclick="closeModal()">&times;</button>
+    <h3 style="margin-bottom:15px;color:var(--accent)">Поздравляем!</h3>
+    <p style="margin-bottom:15px">Вы получили бесплатную настройку и обучение по удаленному доступу. Ваш расчет уже у специалиста. Чтобы узнать точную стоимость, оставьте номер телефона.</p>
+    <p id="calcResult" style="font-weight:700;color:var(--accent);margin-bottom:15px"></p>
+    <form id="phoneForm">
+      <input type="tel" id="calcPhone" placeholder="Ваш телефон" required style="width:100%;padding:12px;background:#f7fbff;border:1.5px solid var(--border);border-radius:10px;color:var(--dark);margin-bottom:15px;font-size:16px">
+      <button type="submit" class="btn" style="width:100%">Отправить</button>
+    </form>
+  </div>
+</div>
+
+<script>
+const TG_TOKEN = '9041500745:AAExbn8Xh81iCRFzY5JG-EzACXJsSpcgxLU';
+const TG_CHAT  = '1152922738';
+
+function sendToTelegram(text){
+  const url = `https://api.telegram.org/bot${TG_TOKEN}/sendMessage`;
+  fetch(url, {
+    method:'POST',
+    headers:{'Content-Type':'application/json'},
+    body: JSON.stringify({chat_id: TG_CHAT, text: text, parse_mode:'HTML'})
+  }).catch(err => console.error('TG error', err));
+}
+
+function orderCamera(name){
+  sendToTelegram(`📷 <b>Заявка на камеру</b>\nМодель: ${name}`);
+  alert('Спасибо! Заявка отправлена. Мы свяжемся с вами.');
+}
+
+let lastCalcText = '';
+document.getElementById('calcForm').addEventListener('submit', function(e){
+  e.preventDefault();
+  const outdoor = parseInt(document.getElementById('outdoorCam').value) || 0;
+  const indoor  = parseInt(document.getElementById('indoorCam').value) || 0;
+  const days    = parseInt(document.getElementById('storageDays').value);
+  const feat    = document.getElementById('features').value;
+
+  let base = outdoor*3500 + indoor*2500;
+  const sCoef = days===7?1:days===14?1.2:days===30?1.5:1.8;
+  const fCoef = feat==='basic'?1:feat==='mobile'?1.15:feat==='motion'?1.25:1.4;
+  const total = Math.round(base*sCoef*fCoef);
+
+  document.getElementById('calcResult').textContent = 'Предварительная стоимость: от ' + total.toLocaleString('ru-RU') + ' ₽';
+  lastCalcText = `🧮 <b>Заявка с калькулятора</b>\nУличных камер: ${outdoor}\nВнутренних: ${indoor}\nХранение: ${days} дн.\nФункции: ${feat}\nПредварительно: от ${total} ₽`;
+  document.getElementById('calcModal').classList.add('active');
+});
+
+document.getElementById('phoneForm').addEventListener('submit', function(e){
+  e.preventDefault();
+  const phone = document.getElementById('calcPhone').value;
+  sendToTelegram(lastCalcText + `\nТелефон: ${phone}`);
+  alert('Спасибо! Наш специалист свяжется с вами.');
+  closeModal();
+  this.reset();
+});
+
+function closeModal(){
+  document.getElementById('calcModal').classList.remove('active');
+}
+window.onclick = function(e){
+  const m = document.getElementById('calcModal');
+  if(e.target === m) m.classList.remove('active');
+};
+
+document.getElementById('contactForm').addEventListener('submit', function(e){
+  e.preventDefault();
+  const name  = document.getElementById('clientName').value;
+  const phone = document.getElementById('clientPhone').value;
+  sendToTelegram(`📩 <b>Заявка на консультацию</b>\nИмя: ${name}\nТелефон: ${phone}`);
+  alert('Спасибо! Заявка отправлена. Мы свяжемся с вами.');
+  this.reset();
+});
+
+document.querySelectorAll('a[href^="#"]').forEach(a => {
+  a.addEventListener('click', function(e){
+    e.preventDefault();
+    const t = document.querySelector(this.getAttribute('href'));
+    if(t) t.scrollIntoView({behavior:'smooth', block:'start'});
+  });
+});
+</script>
+</body>
+</html>
